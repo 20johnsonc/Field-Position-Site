@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T20:10:51.952724+00:00",
+  "generated_at": "2026-11-30T21:29:03.871637+00:00",
   "year": 2026,
   "week": 15,
   "games": [
@@ -22,16 +22,16 @@
         "CBS"
       ],
       "status": "upcoming",
-      "predicted_score": "Army 30 - Navy 27",
-      "predicted_home_score": 30.2,
-      "predicted_away_score": 26.7,
-      "predicted_margin": -3.56,
-      "predicted_total": 56.92,
+      "predicted_score": "Army 31 - Navy 28",
+      "predicted_home_score": 31.4,
+      "predicted_away_score": 27.7,
+      "predicted_margin": -3.74,
+      "predicted_total": 59.15,
       "home_win_prob": 0.6238,
       "away_win_prob": 0.3762,
-      "market_spread": 2.5,
-      "market_total": 37.5,
-      "watchability_score": 50.8,
+      "market_spread": -1.5,
+      "market_total": 40.5,
+      "watchability_score": 54.1,
       "watchability_rank": 1
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T20:10:51.952724+00:00",
+  "generated_at": "2026-11-30T21:29:03.871637+00:00",
   "year": 2024,
   "rankings": [
     {
@@ -73,7 +73,7 @@
       "Net Rating": 22.1,
       "Year": 2024,
       "tags": [
-        "Bully-Ball Ground Attack (Ball-Secure)",
+        "High-Powered Air Assault (Ball-Secure)",
         "Elite Disruptive Defense",
         "Championship Contender"
       ],
@@ -94,7 +94,7 @@
       "Net Rating": 21.5,
       "Year": 2024,
       "tags": [
-        "Methodical Chain-Mover (Ball-Secure)",
+        "High-Powered Ground Attack (Ball-Secure)",
         "Elite Disruptive Defense",
         "Championship Contender"
       ],
@@ -115,7 +115,7 @@
       "Net Rating": 20.7,
       "Year": 2024,
       "tags": [
-        "High-Powered Ground Attack",
+        "High-Powered Offense",
         "Elite Defense",
         "Championship Contender"
       ],
@@ -136,7 +136,7 @@
       "Net Rating": 20.2,
       "Year": 2024,
       "tags": [
-        "High-Powered Air Assault",
+        "High-Powered Ground Attack",
         "Elite Defense",
         "Championship Contender"
       ],
@@ -157,7 +157,7 @@
       "Net Rating": 19.8,
       "Year": 2024,
       "tags": [
-        "Uptempo High-Powered Air Assault",
+        "Uptempo High-Powered Ground Attack",
         "Elite Disruptive Defense",
         "Championship Contender"
       ],
@@ -178,7 +178,7 @@
       "Net Rating": 18.8,
       "Year": 2024,
       "tags": [
-        "Uptempo Methodical Chain-Mover",
+        "Uptempo Bully-Ball Ground Attack",
         "Elite Disruptive Defense",
         "Championship Contender"
       ],
@@ -262,7 +262,7 @@
       "Net Rating": 13.5,
       "Year": 2024,
       "tags": [
-        "High-Powered Air Assault",
+        "Explosive Offense",
         "Stout & Disruptive Defense",
         "Blue-Blood Talent"
       ],
@@ -283,7 +283,7 @@
       "Net Rating": 13.3,
       "Year": 2024,
       "tags": [
-        "High-Powered Offense (Ball-Secure)",
+        "High-Powered Ground Attack (Ball-Secure)",
         "Elite Disruptive Defense",
         "Blue-Blood Talent"
       ],
@@ -325,7 +325,7 @@
       "Net Rating": 12.3,
       "Year": 2024,
       "tags": [
-        "Controlled Pace Efficient Offense",
+        "Controlled Pace Bully-Ball Ground Attack (Pass-Efficient)",
         "Elite Disruptive Defense",
         "Elite Roster"
       ],
@@ -388,7 +388,7 @@
       "Net Rating": 11.4,
       "Year": 2024,
       "tags": [
-        "Controlled Pace Balanced Spread",
+        "Controlled Pace Run-Heavy Offense (Pass-Efficient)",
         "Elite Defense",
         "Underachieving Blue-Blood Talent"
       ],
@@ -430,7 +430,7 @@
       "Net Rating": 11.2,
       "Year": 2024,
       "tags": [
-        "High-Powered Ground Attack (Pass-Efficient)",
+        "High-Powered Air Assault",
         "Stout Secondary Defense",
         "High-Level Roster"
       ],
@@ -451,7 +451,7 @@
       "Net Rating": 10.8,
       "Year": 2024,
       "tags": [
-        "High-Powered Offense",
+        "Bully-Ball Ground Attack",
         "Stout Secondary Defense",
         "Elite Roster"
       ],
@@ -493,7 +493,7 @@
       "Net Rating": 9.9,
       "Year": 2024,
       "tags": [
-        "High-Powered Ground Attack",
+        "Explosive Offense",
         "Sound Defense",
         "Overachieving Above-Average Roster"
       ],
@@ -514,7 +514,7 @@
       "Net Rating": 9.5,
       "Year": 2024,
       "tags": [
-        "Run-Heavy Offense (Ball-Secure)",
+        "Efficient Offense (Ball-Secure)",
         "Elite Defense",
         "Elite Roster"
       ],
@@ -619,7 +619,7 @@
       "Net Rating": 7.7,
       "Year": 2024,
       "tags": [
-        "Bully-Ball Ground Attack",
+        "Efficient Offense",
         "Stout Secondary Defense",
         "Elite Roster"
       ],
@@ -640,7 +640,7 @@
       "Net Rating": 7.6,
       "Year": 2024,
       "tags": [
-        "Explosive Offense (Ball-Secure)",
+        "Bully-Ball Ground Attack (Ball-Secure)",
         "Sound Defense",
         "High-Level Roster"
       ],
@@ -661,7 +661,7 @@
       "Net Rating": 7.4,
       "Year": 2024,
       "tags": [
-        "Efficient Offense",
+        "Run-Heavy Offense (Pass-Efficient)",
         "Stout Secondary Defense",
         "High-Level Roster"
       ],
@@ -724,7 +724,7 @@
       "Net Rating": 6.3,
       "Year": 2024,
       "tags": [
-        "Methodical Chain-Mover",
+        "High-Powered Air Assault",
         "Stout Secondary Defense",
         "Elite Roster"
       ],
@@ -829,7 +829,7 @@
       "Net Rating": 5.4,
       "Year": 2024,
       "tags": [
-        "High-Powered Offense",
+        "Bully-Ball Ground Attack",
         "Sound Defense",
         "High-Level Roster"
       ],
@@ -871,7 +871,7 @@
       "Net Rating": 5.0,
       "Year": 2024,
       "tags": [
-        "Run-Heavy Offense",
+        "Efficient Offense",
         "Sound Defense",
         "Overachieving Above-Average Roster"
       ],
@@ -1207,7 +1207,7 @@
       "Net Rating": 2.1,
       "Year": 2024,
       "tags": [
-        "Volatile Big-Play Offense",
+        "Run-Heavy Offense",
         "Elite Disruptive Defense",
         "Underachieving High-Level Roster"
       ],
@@ -1249,7 +1249,7 @@
       "Net Rating": 1.8,
       "Year": 2024,
       "tags": [
-        "Balanced Spread",
+        "Run-Heavy Offense",
         "Sound Defense",
         "Above-Average Roster"
       ],
@@ -1291,7 +1291,7 @@
       "Net Rating": 1.5,
       "Year": 2024,
       "tags": [
-        "Controlled Pace Run-First Offense (Pass-Efficient)",
+        "Controlled Pace Balanced Spread",
         "Sound Defense",
         "Overachieving Developmental Roster"
       ],
@@ -1333,7 +1333,7 @@
       "Net Rating": 1.0,
       "Year": 2024,
       "tags": [
-        "Run-Heavy Offense (Pass-Efficient)",
+        "Run-First Offense (Pass-Efficient)",
         "Stout Secondary Defense",
         "Above-Average Roster"
       ],
@@ -1417,7 +1417,7 @@
       "Net Rating": -0.1,
       "Year": 2024,
       "tags": [
-        "Controlled Pace Run-Heavy Offense",
+        "Controlled Pace Volatile Big-Play Offense",
         "Disruptive Defense",
         "Above-Average Roster"
       ],
@@ -1438,7 +1438,7 @@
       "Net Rating": -0.1,
       "Year": 2024,
       "tags": [
-        "High-Powered Ground Attack (Pass-Efficient)",
+        "Methodical Chain-Mover",
         "Stout Defense",
         "Above-Average Roster"
       ],
@@ -1480,7 +1480,7 @@
       "Net Rating": -0.9,
       "Year": 2024,
       "tags": [
-        "Run-First Offense (Pass-Efficient)",
+        "Balanced Spread",
         "Sound Defense",
         "Underachieving High-Level Roster"
       ],
@@ -1585,7 +1585,7 @@
       "Net Rating": -1.7,
       "Year": 2024,
       "tags": [
-        "Run-First Offense",
+        "Balanced Spread",
         "Sound Defense",
         "Overachieving Underdog Roster"
       ],
@@ -1627,7 +1627,7 @@
       "Net Rating": -1.8,
       "Year": 2024,
       "tags": [
-        "Balanced Spread",
+        "Bully-Ball Ground Attack",
         "Stout Secondary Defense",
         "Overachieving Underdog Roster"
       ],
@@ -1732,7 +1732,7 @@
       "Net Rating": -2.8,
       "Year": 2024,
       "tags": [
-        "Run-Heavy Offense (Pass-Efficient)",
+        "Run-First Offense (Pass-Efficient)",
         "Sound Defense",
         "Underachieving High-Level Roster"
       ],
@@ -1774,7 +1774,7 @@
       "Net Rating": -3.7,
       "Year": 2024,
       "tags": [
-        "Balanced Spread",
+        "Bully-Ball Ground Attack",
         "Sound Defense",
         "Above-Average Roster"
       ],
@@ -1795,7 +1795,7 @@
       "Net Rating": -3.9,
       "Year": 2024,
       "tags": [
-        "Run-First Offense (Pass-Efficient)",
+        "Balanced Spread",
         "Porous & Passive Defense",
         "Competitive Roster"
       ],
@@ -1816,7 +1816,7 @@
       "Net Rating": -3.9,
       "Year": 2024,
       "tags": [
-        "Run-First Offense (Pass-Efficient)",
+        "High-Powered Air Assault",
         "Sound Defense",
         "Competitive Roster"
       ],
@@ -1837,7 +1837,7 @@
       "Net Rating": -3.9,
       "Year": 2024,
       "tags": [
-        "Run-Heavy Offense",
+        "Volatile Big-Play Offense",
         "Sound Defense",
         "Underachieving Elite Roster"
       ],
@@ -1879,7 +1879,7 @@
       "Net Rating": -4.3,
       "Year": 2024,
       "tags": [
-        "Controlled Pace Run-First Offense",
+        "Controlled Pace Balanced Spread",
         "Sound Defense",
         "Overachieving Developmental Roster"
       ],
@@ -1921,7 +1921,7 @@
       "Net Rating": -5.3,
       "Year": 2024,
       "tags": [
-        "Uptempo Run-Heavy Offense",
+        "Uptempo Balanced Spread",
         "Porous & Passive Defense",
         "Above-Average Roster"
       ],
@@ -1963,7 +1963,7 @@
       "Net Rating": -5.7,
       "Year": 2024,
       "tags": [
-        "Balanced Spread",
+        "Run-Heavy Offense (Pass-Efficient)",
         "Sound Defense",
         "Competitive Roster"
       ],
@@ -2005,7 +2005,7 @@
       "Net Rating": -6.1,
       "Year": 2024,
       "tags": [
-        "Pass-Heavy Anemic Offense (Turnover-Prone)",
+        "Stymied Anemic Offense (Turnover-Prone)",
         "Stout Defense",
         "Underachieving Above-Average Roster"
       ],
@@ -2026,7 +2026,7 @@
       "Net Rating": -6.2,
       "Year": 2024,
       "tags": [
-        "Run-First Offense",
+        "Run-Heavy Offense",
         "Porous & Passive Defense",
         "Above-Average Roster"
       ],
@@ -2047,7 +2047,7 @@
       "Net Rating": -6.3,
       "Year": 2024,
       "tags": [
-        "Uptempo Efficient Offense",
+        "Uptempo High-Powered Air Assault",
         "Porous & Passive Defense",
         "Underachieving High-Level Roster"
       ],
@@ -2068,7 +2068,7 @@
       "Net Rating": -6.5,
       "Year": 2024,
       "tags": [
-        "Uptempo Balanced Spread (Turnover-Prone)",
+        "Uptempo High-Powered Air Assault (Turnover-Prone)",
         "Disruptive Defense",
         "Competitive Roster"
       ],
@@ -2089,7 +2089,7 @@
       "Net Rating": -7.0,
       "Year": 2024,
       "tags": [
-        "Uptempo Run-First Offense (Pass-Efficient)",
+        "Uptempo Balanced Spread",
         "Sound Defense",
         "Above-Average Roster"
       ],
@@ -2110,7 +2110,7 @@
       "Net Rating": -7.3,
       "Year": 2024,
       "tags": [
-        "Anemic Offense",
+        "Pass-Heavy Anemic Offense (Run-Efficient)",
         "Porous & Passive Defense",
         "Above-Average Roster"
       ],
@@ -2152,7 +2152,7 @@
       "Net Rating": -9.5,
       "Year": 2024,
       "tags": [
-        "Stymied Anemic Offense",
+        "Run-Heavy Offense",
         "Sound Defense",
         "Competitive Roster"
       ],
@@ -2278,7 +2278,7 @@
       "Net Rating": -10.0,
       "Year": 2024,
       "tags": [
-        "Pass-Heavy Anemic Offense",
+        "Stymied Anemic Offense",
         "Sound Defense",
         "Developmental Roster"
       ],
@@ -2299,7 +2299,7 @@
       "Net Rating": -10.1,
       "Year": 2024,
       "tags": [
-        "Efficient Offense (Turnover-Prone)",
+        "High-Powered Air Assault (Run-Efficient, Turnover-Prone)",
         "Vulnerable Defense",
         "Underdog Roster"
       ],
@@ -2341,7 +2341,7 @@
       "Net Rating": -10.7,
       "Year": 2024,
       "tags": [
-        "Uptempo Balanced Spread",
+        "Uptempo Run-First Offense",
         "Porous & Passive Defense",
         "Above-Average Roster"
       ],
@@ -2404,7 +2404,7 @@
       "Net Rating": -11.5,
       "Year": 2024,
       "tags": [
-        "Controlled Pace Pass-Heavy Anemic Offense",
+        "Controlled Pace Stymied Anemic Offense",
         "Sound Defense",
         "Developmental Roster"
       ],
@@ -2425,7 +2425,7 @@
       "Net Rating": -12.1,
       "Year": 2024,
       "tags": [
-        "Anemic Offense",
+        "Pass-Heavy Anemic Offense (Run-Efficient)",
         "Sound Defense",
         "Above-Average Roster"
       ],
@@ -2509,7 +2509,7 @@
       "Net Rating": -13.0,
       "Year": 2024,
       "tags": [
-        "Controlled Pace High-Powered Air Assault (Turnover-Prone)",
+        "Controlled Pace Balanced Spread (Turnover-Prone)",
         "Porous & Passive Defense",
         "Underachieving High-Level Roster"
       ],
@@ -2593,7 +2593,7 @@
       "Net Rating": -15.5,
       "Year": 2024,
       "tags": [
-        "Pass-Heavy Anemic Offense",
+        "Stymied Anemic Offense",
         "Sound Defense",
         "Competitive Roster"
       ],
@@ -2635,7 +2635,7 @@
       "Net Rating": -16.2,
       "Year": 2024,
       "tags": [
-        "Controlled Pace Anemic Offense",
+        "Controlled Pace Pass-Heavy Anemic Offense (Run-Efficient)",
         "Porous & Passive Defense",
         "Underdog Roster"
       ],
@@ -2656,7 +2656,7 @@
       "Net Rating": -16.7,
       "Year": 2024,
       "tags": [
-        "Stymied Anemic Offense (Turnover-Prone)",
+        "Pass-Heavy Anemic Offense (Turnover-Prone)",
         "Sound Defense",
         "Underdog Roster"
       ],
@@ -2677,7 +2677,7 @@
       "Net Rating": -16.8,
       "Year": 2024,
       "tags": [
-        "Pass-Heavy Anemic Offense",
+        "Stymied Anemic Offense",
         "Porous & Passive Defense",
         "Underdog Roster"
       ],
@@ -2740,7 +2740,7 @@
       "Net Rating": -18.2,
       "Year": 2024,
       "tags": [
-        "Pass-Heavy Anemic Offense",
+        "Stymied Anemic Offense",
         "Porous & Passive Defense",
         "Competitive Roster"
       ],
@@ -2761,7 +2761,7 @@
       "Net Rating": -20.8,
       "Year": 2024,
       "tags": [
-        "Uptempo Pass-Heavy Anemic Offense",
+        "Uptempo Run-Heavy Offense",
         "Vulnerable Defense",
         "Above-Average Roster"
       ],
@@ -2782,7 +2782,7 @@
       "Net Rating": -21.6,
       "Year": 2024,
       "tags": [
-        "Pass-Heavy Anemic Offense (Turnover-Prone)",
+        "Stymied Anemic Offense (Turnover-Prone)",
         "Vulnerable Defense",
         "Underachieving Above-Average Roster"
       ],
