@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:29:03.871637+00:00",
+  "generated_at": "2026-12-03T19:44:29.552117+00:00",
   "year": 2026,
   "week": 14,
   "games": [
@@ -30,8 +30,8 @@
       "home_win_prob": 0.8772,
       "away_win_prob": 0.1228,
       "market_spread": -13.0,
-      "market_total": 51.5,
-      "watchability_score": 60.1,
+      "market_total": 51.0,
+      "watchability_score": 59.8,
       "watchability_rank": 7
     },
     {
@@ -61,9 +61,40 @@
       "home_win_prob": 0.7365,
       "away_win_prob": 0.2635,
       "market_spread": -3.0,
-      "market_total": 51.5,
-      "watchability_score": 70.5,
+      "market_total": 52.0,
+      "watchability_score": 70.7,
       "watchability_rank": 5
+    },
+    {
+      "game_id": 401869542,
+      "week": 14,
+      "year": 2026,
+      "home_team": "Boise State",
+      "away_team": "San Diego State",
+      "start_date": "2026-12-05 01:00:00+00:00",
+      "home_conference": "Pac-12",
+      "away_conference": "Pac-12",
+      "is_playoff": false,
+      "round_name": "Pac-12 Championship",
+      "bowl_name": null,
+      "kickoff_utc": "2026-12-05T01:00:00Z",
+      "start_time_tbd": false,
+      "tv_channel": "CBS",
+      "tv_all": [
+        "CBS"
+      ],
+      "status": "upcoming",
+      "predicted_score": "Boise State 39 - San Diego State 20",
+      "predicted_home_score": 38.8,
+      "predicted_away_score": 20.0,
+      "predicted_margin": -18.84,
+      "predicted_total": 58.8,
+      "home_win_prob": 0.9259,
+      "away_win_prob": 0.0741,
+      "market_spread": -17.5,
+      "market_total": 57.5,
+      "watchability_score": 49.9,
+      "watchability_rank": 10
     },
     {
       "game_id": 401869533,
@@ -97,37 +128,6 @@
       "watchability_rank": 2
     },
     {
-      "game_id": 401869542,
-      "week": 14,
-      "year": 2026,
-      "home_team": "Boise State",
-      "away_team": "San Diego State",
-      "start_date": "2026-12-05 01:00:00+00:00",
-      "home_conference": "Pac-12",
-      "away_conference": "Pac-12",
-      "is_playoff": false,
-      "round_name": "Pac-12 Championship",
-      "bowl_name": null,
-      "kickoff_utc": "2026-12-05T01:00:00Z",
-      "start_time_tbd": false,
-      "tv_channel": "CBS",
-      "tv_all": [
-        "CBS"
-      ],
-      "status": "upcoming",
-      "predicted_score": "Boise State 39 - San Diego State 20",
-      "predicted_home_score": 38.8,
-      "predicted_away_score": 20.0,
-      "predicted_margin": -18.84,
-      "predicted_total": 58.8,
-      "home_win_prob": 0.9259,
-      "away_win_prob": 0.0741,
-      "market_spread": -17.0,
-      "market_total": 58.0,
-      "watchability_score": 50.6,
-      "watchability_rank": 10
-    },
-    {
       "game_id": 401874049,
       "week": 14,
       "year": 2026,
@@ -153,9 +153,9 @@
       "predicted_total": 49.24,
       "home_win_prob": 0.8235,
       "away_win_prob": 0.1765,
-      "market_spread": -7.0,
+      "market_spread": -7.5,
       "market_total": 40.0,
-      "watchability_score": 58.3,
+      "watchability_score": 57.8,
       "watchability_rank": 8
     },
     {
@@ -185,8 +185,8 @@
       "home_win_prob": 0.2935,
       "away_win_prob": 0.7065,
       "market_spread": 7.5,
-      "market_total": 49.0,
-      "watchability_score": 51.7,
+      "market_total": 49.5,
+      "watchability_score": 52.0,
       "watchability_rank": 9
     },
     {
@@ -215,9 +215,9 @@
       "predicted_total": 57.73,
       "home_win_prob": 0.672,
       "away_win_prob": 0.328,
-      "market_spread": -3.5,
-      "market_total": 58.5,
-      "watchability_score": 98.0,
+      "market_spread": -3.0,
+      "market_total": 57.0,
+      "watchability_score": 97.6,
       "watchability_rank": 1
     },
     {
@@ -246,10 +246,41 @@
       "predicted_total": 47.36,
       "home_win_prob": 0.8438,
       "away_win_prob": 0.1562,
-      "market_spread": -10.0,
-      "market_total": 44.5,
-      "watchability_score": 86.3,
+      "market_spread": -8.0,
+      "market_total": 44.0,
+      "watchability_score": 87.3,
       "watchability_rank": 3
+    },
+    {
+      "game_id": 401869534,
+      "week": 14,
+      "year": 2026,
+      "home_team": "Indiana",
+      "away_team": "UCLA",
+      "start_date": "2026-12-06 01:00:00+00:00",
+      "home_conference": "Big Ten",
+      "away_conference": "Big Ten",
+      "is_playoff": false,
+      "round_name": "Big Ten Championship",
+      "bowl_name": null,
+      "kickoff_utc": "2026-12-06T01:00:00Z",
+      "start_time_tbd": false,
+      "tv_channel": "Fox",
+      "tv_all": [
+        "Fox"
+      ],
+      "status": "upcoming",
+      "predicted_score": "Indiana 28 - UCLA 15",
+      "predicted_home_score": 27.6,
+      "predicted_away_score": 14.9,
+      "predicted_margin": -12.73,
+      "predicted_total": 42.51,
+      "home_win_prob": 0.8438,
+      "away_win_prob": 0.1562,
+      "market_spread": 14.0,
+      "market_total": 38.0,
+      "watchability_score": 74.1,
+      "watchability_rank": 4
     },
     {
       "game_id": 401869532,
@@ -277,41 +308,10 @@
       "predicted_total": 57.55,
       "home_win_prob": 0.5022,
       "away_win_prob": 0.4978,
-      "market_spread": -7.0,
-      "market_total": 54.0,
-      "watchability_score": 63.7,
+      "market_spread": -6.0,
+      "market_total": 55.0,
+      "watchability_score": 65.2,
       "watchability_rank": 6
-    },
-    {
-      "game_id": 401869534,
-      "week": 14,
-      "year": 2026,
-      "home_team": "UCLA",
-      "away_team": "Indiana",
-      "start_date": "2026-12-06 01:00:00+00:00",
-      "home_conference": "Big Ten",
-      "away_conference": "Big Ten",
-      "is_playoff": false,
-      "round_name": "Big Ten Championship",
-      "bowl_name": null,
-      "kickoff_utc": "2026-12-06T01:00:00Z",
-      "start_time_tbd": false,
-      "tv_channel": "Fox",
-      "tv_all": [
-        "Fox"
-      ],
-      "status": "upcoming",
-      "predicted_score": "UCLA 18 - Indiana 24",
-      "predicted_home_score": 18.1,
-      "predicted_away_score": 24.5,
-      "predicted_margin": 6.38,
-      "predicted_total": 42.52,
-      "home_win_prob": 0.2935,
-      "away_win_prob": 0.7065,
-      "market_spread": 14.0,
-      "market_total": 38.0,
-      "watchability_score": 74.1,
-      "watchability_rank": 4
     }
   ]
 }
