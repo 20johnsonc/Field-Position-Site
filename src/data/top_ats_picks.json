@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:31:48.795682+00:00",
+  "generated_at": "2026-12-03T19:47:10.856350+00:00",
   "method": "Rank upcoming, market-lined games by Kelly fraction of cover_prob = Phi(|predicted_margin - market_spread| / resid_std) at -110 odds. Only games with cover_prob at least 4 pts above the no-vig market probability qualify; take the top 5 per week.",
   "backtest_cover_rate": 0.5068,
   "picks_by_week": {
@@ -7,16 +7,16 @@
       {
         "game_id": 401869534,
         "week": 14,
-        "home_team": "UCLA",
-        "away_team": "Indiana",
+        "home_team": "Indiana",
+        "away_team": "UCLA",
         "market_spread": 14.0,
-        "predicted_margin": 6.38,
-        "pick": "UCLA",
+        "predicted_margin": -12.73,
+        "pick": "Indiana",
         "pick_side": "home",
-        "edge_pts": 7.6,
-        "cover_prob": 0.6841,
-        "prob_edge": 0.1841,
-        "kelly_fraction": 0.3365
+        "edge_pts": 26.7,
+        "cover_prob": 0.9536,
+        "prob_edge": 0.4536,
+        "kelly_fraction": 0.9025
       },
       {
         "game_id": 401869546,
@@ -33,32 +33,18 @@
         "kelly_fraction": 0.299
       },
       {
-        "game_id": 401869532,
+        "game_id": 401869545,
         "week": 14,
-        "home_team": "UTSA",
-        "away_team": "North Texas",
-        "market_spread": -7.0,
-        "predicted_margin": -1.42,
-        "pick": "North Texas",
-        "pick_side": "away",
-        "edge_pts": 5.6,
-        "cover_prob": 0.6371,
-        "prob_edge": 0.1371,
-        "kelly_fraction": 0.238
-      },
-      {
-        "game_id": 401874049,
-        "week": 14,
-        "home_team": "New Mexico",
-        "away_team": "North Dakota State",
-        "market_spread": -7.0,
-        "predicted_margin": -12.39,
-        "pick": "New Mexico",
+        "home_team": "Georgia",
+        "away_team": "Texas",
+        "market_spread": -8.0,
+        "predicted_margin": -13.51,
+        "pick": "Georgia",
         "pick_side": "home",
-        "edge_pts": 5.4,
-        "cover_prob": 0.6326,
-        "prob_edge": 0.1326,
-        "kelly_fraction": 0.2286
+        "edge_pts": 5.5,
+        "cover_prob": 0.6355,
+        "prob_edge": 0.1355,
+        "kelly_fraction": 0.2345
       },
       {
         "game_id": 401869535,
@@ -73,6 +59,20 @@
         "cover_prob": 0.6217,
         "prob_edge": 0.1217,
         "kelly_fraction": 0.2056
+      },
+      {
+        "game_id": 401874049,
+        "week": 14,
+        "home_team": "New Mexico",
+        "away_team": "North Dakota State",
+        "market_spread": -7.5,
+        "predicted_margin": -12.39,
+        "pick": "New Mexico",
+        "pick_side": "home",
+        "edge_pts": 4.9,
+        "cover_prob": 0.6207,
+        "prob_edge": 0.1207,
+        "kelly_fraction": 0.2036
       }
     ],
     "15": [
