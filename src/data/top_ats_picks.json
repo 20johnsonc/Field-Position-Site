@@ -1,94 +1,52 @@
 {
-  "generated_at": "2026-12-03T19:47:10.856350+00:00",
+  "generated_at": "2026-12-07T01:16:38.555001+00:00",
   "method": "Rank upcoming, market-lined games by Kelly fraction of cover_prob = Phi(|predicted_margin - market_spread| / resid_std) at -110 odds. Only games with cover_prob at least 4 pts above the no-vig market probability qualify; take the top 5 per week.",
-  "backtest_cover_rate": 0.5068,
+  "backtest_cover_rate": 0.5101,
   "picks_by_week": {
     "14": [
       {
-        "game_id": 401869534,
+        "game_id": 401874295,
         "week": 14,
-        "home_team": "Indiana",
-        "away_team": "UCLA",
-        "market_spread": 14.0,
-        "predicted_margin": -12.73,
+        "home_team": "BYU",
+        "away_team": "Indiana",
+        "market_spread": 1.5,
+        "predicted_margin": 3.87,
         "pick": "Indiana",
-        "pick_side": "home",
-        "edge_pts": 26.7,
-        "cover_prob": 0.9536,
-        "prob_edge": 0.4536,
-        "kelly_fraction": 0.9025
-      },
-      {
-        "game_id": 401869546,
-        "week": 14,
-        "home_team": "Georgia Southern",
-        "away_team": "Louisiana Tech",
-        "market_spread": -3.0,
-        "predicted_margin": -9.83,
-        "pick": "Georgia Southern",
-        "pick_side": "home",
-        "edge_pts": 6.8,
-        "cover_prob": 0.6662,
-        "prob_edge": 0.1662,
-        "kelly_fraction": 0.299
-      },
-      {
-        "game_id": 401869545,
-        "week": 14,
-        "home_team": "Georgia",
-        "away_team": "Texas",
-        "market_spread": -8.0,
-        "predicted_margin": -13.51,
-        "pick": "Georgia",
-        "pick_side": "home",
-        "edge_pts": 5.5,
-        "cover_prob": 0.6355,
-        "prob_edge": 0.1355,
-        "kelly_fraction": 0.2345
-      },
-      {
-        "game_id": 401869535,
-        "week": 14,
-        "home_team": "Liberty",
-        "away_team": "Jacksonville State",
-        "market_spread": -13.0,
-        "predicted_margin": -17.93,
-        "pick": "Liberty",
-        "pick_side": "home",
-        "edge_pts": 4.9,
-        "cover_prob": 0.6217,
-        "prob_edge": 0.1217,
-        "kelly_fraction": 0.2056
-      },
-      {
-        "game_id": 401874049,
-        "week": 14,
-        "home_team": "New Mexico",
-        "away_team": "North Dakota State",
-        "market_spread": -7.5,
-        "predicted_margin": -12.39,
-        "pick": "New Mexico",
-        "pick_side": "home",
-        "edge_pts": 4.9,
-        "cover_prob": 0.6207,
-        "prob_edge": 0.1207,
-        "kelly_fraction": 0.2036
+        "pick_side": "away",
+        "edge_pts": 2.4,
+        "cover_prob": 0.5592,
+        "prob_edge": 0.0592,
+        "kelly_fraction": 0.0744
       }
     ],
     "15": [
+      {
+        "game_id": 401874297,
+        "week": 15,
+        "home_team": "Texas",
+        "away_team": "Boise State",
+        "market_spread": -20.0,
+        "predicted_margin": -24.27,
+        "pick": "Texas",
+        "pick_side": "home",
+        "edge_pts": 4.3,
+        "cover_prob": 0.6058,
+        "prob_edge": 0.1058,
+        "kelly_fraction": 0.1722
+      },
       {
         "game_id": 401862844,
         "week": 15,
         "home_team": "Army",
         "away_team": "Navy",
-        "market_spread": -1.5,
+        "market_spread": -1.0,
         "predicted_margin": -3.74,
         "pick": "Army",
         "pick_side": "home",
-        "edge_pts": 2.2,
-        "cover_prob": 0.556,
-        "prob_edge": 0.056,
-        "kelly_fraction": 0.0676
+        "edge_pts": 2.7,
+        "cover_prob": 0.5684,
+        "prob_edge": 0.0684,
+        "kelly_fraction": 0.0936
       }
     ]
   }
